@@ -1,0 +1,7 @@
+{
+  "name": "ASSITENTE DA INFINITY TELER ",
+  "description": "Uma plataforma de pesquisa avançada e chat inteligente alimentada pelo Google Gemini 3 Pro, com busca em tempo real e interface moderna.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
